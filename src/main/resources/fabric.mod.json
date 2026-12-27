@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "spsearch",
+  "version": "${version}",
+  "name": "SpSearch",
+  "description": "Dungeon-room and spawner candidate detection for Meteor Client.",
+  "authors": ["spsearch"],
+  "contact": { "sources": "https://github.com/binancianmishok25-lang/spsearch" },
+  "environment": "client",
+  "entrypoints": { "meteor": ["dev.spsearch.SpSearchAddon"] },
+  "custom": {
+    "meteor-client:color": "145,70,220",
+    "modmenu": { "parent": { "id": "meteor-client" } }
+  },
+  "depends": {
+    "java": ">=${jdk_version}",
+    "minecraft": "~1.21.11",
+    "meteor-client": "*"
+  }
+}
