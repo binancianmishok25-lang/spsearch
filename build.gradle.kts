@@ -21,9 +21,9 @@ repositories {
 
 dependencies {
     minecraft(libs.minecraft)
-    add("mappings", loom.officialMojangMappings())
-    add("modImplementation", libs.fabric.loader)
-    add("modImplementation", libs.meteor.client)
+    mappings(loom.officialMojangMappings())
+    modImplementation(libs.fabric.loader)
+    modImplementation(libs.meteor.client)
 }
 
 java {
